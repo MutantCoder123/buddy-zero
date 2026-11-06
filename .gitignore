@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# local runtime state (recreated by `python -m buddy demo` / `reset`)
+*.db
+*.db-journal
+state/
+logs/
+.cache/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local-only notes (personal data, screenshots before you choose what to share)
+private/
+.streamlit/secrets.toml
