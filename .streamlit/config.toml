@@ -5,6 +5,10 @@ backgroundColor = "#FFFFFF"
 secondaryBackgroundColor = "#F6F8FB"
 textColor = "#1E2A44"
 
+[server]
+# local demo, one student: don't expose it on the network
+address = "localhost"
+
 [client]
 toolbarMode = "minimal"
 

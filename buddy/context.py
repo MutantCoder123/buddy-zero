@@ -37,10 +37,15 @@ def build_summary(kb, profile, beliefs, plan):
     return "\n".join(lines)
 
 
+CHECKED_FIELDS = ("skill", "score", "course", "grade", "goal")  # validated against the KB; `note` is free text, so left out
+
+
 def fetch_history(store, limit=6):
     """Last `limit` plan versions with the event that caused each and its code-made changes."""
     lines = []
     for v in store.versions()[-limit:]:
         changes = "; ".join(f"{c['change']} {c['item']} ({c['because']})" for c in v["diff"]) or "first plan"
-        lines.append(f"v{v['version']} after {v['event_kind']} {v['event_payload']}: {changes}")
+        payload = v["event_payload"] if isinstance(v["event_payload"], dict) else {}
+        fields = {k: payload[k] for k in CHECKED_FIELDS if payload.get(k) is not None}
+        lines.append(f"v{v['version']} after {v['event_kind']} {fields}: {changes}")
     return "\n".join(lines)

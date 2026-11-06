@@ -28,7 +28,7 @@ class Event(BaseModel):
     course: Optional[str] = None
     grade: Optional[str] = None
     goal: Optional[str] = None
-    note: str = ""
+    note: str = Field(default="", max_length=200)
 
 
 def validate_event(kb, raw):
