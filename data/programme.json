@@ -1,0 +1,18 @@
+{
+  "_about": "Layout of the remaining semesters (VI-VIII) of IIT Patna B.Tech CSE, from the revised curriculum p22-23. 'other_lecture_courses' counts lecture-based courses in that semester that are not in our KB (needed for the course-count cap). 'options' lists only the KB courses that can fill a slot; the real slot has more options (see data/raw/iitp_cse_curriculum_extract.csv).",
+  "programme": "B.Tech Computer Science and Engineering, IIT Patna",
+  "source": {"doc": "https://academics.iitp.ac.in/revised_curriculum/Revised_Curriculumn.pdf", "pages": [22, 23]},
+  "semesters": {
+    "6": {"core": ["CS3202", "CS3203", "CS3299"],
+          "other_lecture_courses": 1, "other_note": "CS3201 Cyber Security (core, not in our KB)",
+          "slots": [{"slot": "DE-I", "options": ["CS3205", "CS3207"]}]},
+    "7": {"core": [],
+          "other_lecture_courses": 2, "other_note": "IDE-III and HSS Elective II; plus CS4198 Summer Internship and CS4199 Project-I (project/lab)",
+          "slots": [{"slot": "DE-II", "options": []}, {"slot": "DE-III", "options": []}]},
+    "8": {"core": [],
+          "other_lecture_courses": 1, "other_note": "DE-VI (no goal-relevant option in our KB); plus CS4299 Project-II",
+          "slots": [{"slot": "DE-IV", "options": ["CS4202", "CS4203"]}, {"slot": "DE-V", "options": ["CS4207", "CS4215"]}]}
+  },
+  "lab_courses_fixed": {"6": 0, "7": 2, "8": 1},
+  "plan_semesters": [6, 7, 8]
+}

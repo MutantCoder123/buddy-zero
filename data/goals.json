@@ -1,0 +1,76 @@
+{
+  "_about": "Hand-written goal -> required skills map (decision A2 = hand-written). Each skill says WHY the goal needs it. 'kind' is concept (a grade is fair evidence) or impl (only a hands-on check is strong evidence). Deferred idea (F-01): an LLM tool that searches trusted sources to propose skills for a new goal, stored here after human review.",
+  "skills": {
+    "programming_impl":     {"kind": "impl",    "label": "Write working programs on your own"},
+    "dsa_concepts":         {"kind": "concept", "label": "Data structures: ideas and trade-offs"},
+    "dsa_impl":             {"kind": "impl",    "label": "Implement data structures from scratch"},
+    "algorithm_analysis":   {"kind": "concept", "label": "Analyse algorithms (complexity, correctness)"},
+    "os_concepts":          {"kind": "concept", "label": "Operating-system concepts"},
+    "systems_impl":         {"kind": "impl",    "label": "Systems programming (processes, threads, sockets)"},
+    "ml_concepts":          {"kind": "concept", "label": "Machine-learning theory"},
+    "ml_impl":              {"kind": "impl",    "label": "Train and evaluate ML models yourself"},
+    "dl_concepts":          {"kind": "concept", "label": "Deep-learning theory"},
+    "dl_impl":              {"kind": "impl",    "label": "Build and train neural networks yourself"},
+    "statistical_learning": {"kind": "concept", "label": "Statistical learning theory"},
+    "generative_models":    {"kind": "concept", "label": "Generative models (GANs, VAEs, diffusion)"},
+    "iot_systems":          {"kind": "impl",    "label": "Sensors, embedded devices, IoT systems"},
+    "robotics_systems":     {"kind": "concept", "label": "Robotics: kinematics, sensing, autonomous systems"},
+    "software_design":      {"kind": "concept", "label": "Software design and abstraction"},
+    "oop_impl":             {"kind": "impl",    "label": "Build object-oriented software"},
+    "se_process":           {"kind": "concept", "label": "Software process (SDLC, testing, teamwork)"},
+    "distributed_systems":  {"kind": "concept", "label": "Distributed systems"},
+    "research_project":     {"kind": "impl",    "label": "Run an independent project end to end"}
+  },
+  "goals": {
+    "ms_research_robotics": {
+      "label": "MS abroad / research in robotics and AI",
+      "required": {
+        "programming_impl":     "Research code is written by you, not by an AI agent.",
+        "dsa_impl":             "MS coding interviews and research prototypes need hands-on DS skill.",
+        "algorithm_analysis":   "Reading and writing papers needs complexity arguments.",
+        "ml_concepts":          "Robot learning builds on ML theory.",
+        "ml_impl":              "You must run your own experiments.",
+        "dl_concepts":          "Perception for robots is mostly deep learning.",
+        "dl_impl":              "Research means training models yourself.",
+        "statistical_learning": "Grad-level ML courses assume it.",
+        "iot_systems":          "Robots are sensors plus embedded compute.",
+        "robotics_systems":     "The research area itself.",
+        "research_project":     "Admissions committees look for an independent project."
+      },
+      "milestones": [
+        {"id": "M-CAPSTONE", "when": "Sem VI (Jan-May 2027)", "what": "Capstone CS3299 on a robotics/AI problem, built without AI-written code"},
+        {"id": "M-RINTERN", "when": "Summer 2027", "what": "Research internship (counts as CS4198)"},
+        {"id": "M-GRE", "when": "By Aug 2027", "what": "GRE/TOEFL done before MS applications (Sep-Dec 2027)"}
+      ]
+    },
+    "software_engineer": {
+      "label": "Software engineering role",
+      "required": {
+        "programming_impl":    "Daily work is writing code.",
+        "dsa_concepts":        "Interviews test DS reasoning.",
+        "dsa_impl":            "Interviews test implementing DS live.",
+        "algorithm_analysis":  "Interviews ask for complexity.",
+        "software_design":     "Design rounds and real codebases.",
+        "oop_impl":            "Most industry code is object-oriented.",
+        "se_process":          "Teams work in a defined process.",
+        "os_concepts":         "Systems interviews.",
+        "systems_impl":        "Backend work touches processes and networking.",
+        "distributed_systems": "Most modern services are distributed."
+      },
+      "milestones": [
+        {"id": "M-SINTERN", "when": "Summer 2027", "what": "Software internship (counts as CS4198)"},
+        {"id": "M-DSA-PREP", "when": "Jan-Jun 2027", "what": "Timed DS/algorithm practice, written without AI help"}
+      ]
+    }
+  },
+  "practice": {
+    "_about": "Open resources for hands-on practice, by skill. All links are real public pages.",
+    "dsa_impl": {"title": "Implement each structure from Open Data Structures, then test it", "url": "https://opendatastructures.org/"},
+    "programming_impl": {"title": "MIT Missing Semester: tools for writing code on your own", "url": "https://missing.csail.mit.edu/"},
+    "algorithm_analysis": {"title": "MIT OCW 6.006 Introduction to Algorithms problem sets", "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"},
+    "ml_impl": {"title": "Dive into Deep Learning: code the chapters yourself", "url": "https://d2l.ai/"},
+    "dl_impl": {"title": "Dive into Deep Learning: build the models from scratch", "url": "https://d2l.ai/"},
+    "systems_impl": {"title": "OSTEP projects (processes, threads)", "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"},
+    "robotics_systems": {"title": "Modern Robotics (Lynch and Park), free book + videos", "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics"}
+  }
+}

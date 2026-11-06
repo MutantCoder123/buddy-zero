@@ -1,0 +1,77 @@
+page,section,code,title,L,T,P,C
+1,SEMESTER I,MA1101,Calculus and Linear Algebra,3,1,0,4.0
+1,SEMESTER I,CS1101,Foundations of Programming,3,0,3,4.5
+1,SEMESTER II,MA1201,Probability Theory and Ordinary Differential Equations,3,1,0,4
+1,SEMESTER II,CS1201,Data Structure,3,0,3,4.5
+22,SEMESTER III,CS2101,Algorithm,3,0,3,4.5
+22,SEMESTER III,CS2102,Digital Logic and Computer Organization,3,0,3,4.5
+22,SEMESTER III,CS2103,Artificial Intelligence Concepts,2,0,2,3
+22,SEMESTER III,CS2104,Discrete Mathematics,3,0,0,3
+22,SEMESTER III,CS2105,Optimization Techniques,3,0,0,3
+22,SEMESTER III,HS21XX,HSS Elective I,3,0,0,3
+22,SEMESTER IV,CS2201,Formal Language and Automata Theory,3,0,0,3
+22,SEMESTER IV,CS2202,Database and Warehousing,3,0,2,4
+22,SEMESTER IV,CS2203,Artificial Intelligence,3,0,3,4.5
+22,SEMESTER IV,CS2204,IT Workshop,0,2,2,3
+22,SEMESTER IV,CS2206,Computer Architecture,3,0,3,4.5
+22,SEMESTER IV,XX22PQ,IDE - I,3,0,0,3
+22,SEMESTER V,CS3101,Operating System,3,0,3,4.5
+22,SEMESTER V,CS3102,Computer Network,3,0,3,4.5
+22,SEMESTER V,CS3103,Machine Learning,3,0,3,4.5
+22,SEMESTER V,CS3104,Compiler,3,0,3,4.5
+22,SEMESTER V,XX31PQ,IDE - II,3,0,0,3
+22,SEMESTER VI,CS3201,Cyber Security,3,0,2,4
+22,SEMESTER VI,CS3202,Deep Learning,3,0,3,4.5
+22,SEMESTER VI,CS3203,Internet of Things,3,0,3,4.5
+22,SEMESTER VI,CS32XX,DE-I (CS ELECTIVES LIST),3,0,0,3
+22,SEMESTER VI,CS3299,Capstone Project,0,0,6,3
+22,SEMESTER VII,CS41XX,DE-II (CS ELECTIVES LIST),3,0,0,3
+22,SEMESTER VII,CS41XX,DE-III (CS ELECTIVES LIST),3,0,0,3
+22,SEMESTER VII,XX41PQ,IDE-III,3,0,0,3
+22,SEMESTER VII,HS41XX,HSS Elective II,3,0,0,3
+22,SEMESTER VII,CS4198,Summer Internship*/ Summer Project,0,0,12,3
+22,SEMESTER VII,CS4199,Project - I,0,0,12,6
+23,SEMESTER VIII,CS42XX,DE-IV (CS Elective List),3,0,0,3
+23,SEMESTER VIII,CS42XX,DE-V (CS Elective List),3,0,0,3
+23,SEMESTER VIII,CS42XX,DE-VI (CS Elective List),3,0,0,3
+23,SEMESTER VIII,CS4299,Project - II,0,0,16,8
+23,Department Elective - I,CS3205,Object-Oriented Programming,3,0,0,3
+23,Department Elective - I,CS3206,Agile Computing,3,0,0,3
+23,Department Elective - I,CS3207,Software Engineering,3,0,0,3
+23,Department Elective - I,CS3208,Bayesian Data Analysis,3,0,0,3
+23,Department Elective - I,CS3209,Data Mining,3,0,0,3
+23,Department Elective - I,CS3210,Information Retrieval,3,0,0,3
+24,Department Elective - II,CS4101,Pattern Recognition,3,0,0,3
+24,Department Elective - II,CS4102,Principles of Programming Languages,3,0,0,3
+24,Department Elective - II,CS4103,Social Networks,3,0,0,3
+24,Department Elective - II,CS4104,Multimedia System,3,0,0,3
+24,Department Elective - II,CS4105,Program Analysis and Verification,3,0,0,3
+24,Department Elective - III,CS4106,Graph Machine Learning,3,0,0,3
+24,Department Elective - III,CS4107,Bioinformatics,3,0,0,3
+24,Department Elective - III,CS4108,Time Series Analysis,3,0,0,3
+24,Department Elective - III,CS4109,Computational Data Analysis,3,0,0,3
+24,Department Elective - III,CS4110,Blockchain Technology,3,0,0,3
+24,Department Elective - III,CS4112,Graph Theory,3,0,0,3
+24,Department Elective - IV,CS4201,Multivariate Analysis,3,0,0,3
+24,Department Elective - IV,CS4202,Generative AI,3,0,0,3
+24,Department Elective - IV,CS4203,Statistical Machine Learning,3,0,0,3
+24,Department Elective - IV,CS4204,Text Mining,3,0,0,3
+24,Department Elective - IV,CS4214,Combinatorial Optimization,3,0,0,3
+24,Department Elective - V,CS4205,Cloud Computing,3,0,0,3
+24,Department Elective - V,CS4206,Quantum Computing,3,0,0,3
+24,Department Elective - V,CS4207,Drone Data Processing,3,0,0,3
+24,Department Elective - V,CS4208,Edge Computing,3,0,0,3
+24,Department Elective - V,CS4209,Wireless Networks,3,0,0,3
+24,Department Elective - V,CS4215,Distributed Computing,3,0,0,3
+24,Department Elective - V,CS4216,Parallel Computing,3,0,0,3
+24,Department Elective - VI,CS4210,Computer Security,3,0,0,3
+24,Department Elective - VI,CS4211,Cryptography,3,0,0,3
+24,Department Elective - VI,CS4212,Big Data Analytics,3,0,0,3
+24,Department Elective - VI,CS4213,Computer Forensics,3,0,0,3
+25,IDE-I,CS2207,Introduction to Data Science,3,0,0,3
+25,IDE-II,CS3106,Computer Graphics,3,0,0,3
+25,IDE-III,CS4113,Data Analysis and Visualization,3,0,0,3
+25,Minor-I,CS2101,Algorithm,3,0,3,4.5
+25,Minor-II,CS2202,Database and Warehousing,3,0,2,4
+25,Minor-III,CS3101,Operating System,3,0,3,4.5
+25,Minor-IV,CS3201,Cyber Security,3,0,2,4

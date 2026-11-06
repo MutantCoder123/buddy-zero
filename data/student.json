@@ -1,0 +1,15 @@
+{
+  "_about": "A made-up student. Grades are invented (never real records). Persona: 'Student targeting MS abroad or research'. Complication: did most labs with an AI agent, so grades overstate implementation skill.",
+  "name": "Student A",
+  "programme": "B.Tech CSE, IIT Patna (2024 batch)",
+  "current_semester": 5,
+  "cpi": 7.6,
+  "goal": "ms_research_robotics",
+  "completed": {"CS1101": "AB", "CS1201": "BB", "CS2101": "BC"},
+  "in_progress": ["CS3101", "CS3103"],
+  "self_declared": [
+    {"skill": "ml_impl", "score": 70, "note": "Did a few Kaggle notebooks (with heavy AI help)"}
+  ],
+  "complication": "Did most course labs with an AI coding agent; can explain the code at a surface level in viva, but can't implement things on their own.",
+  "hours_per_week": 10
+}

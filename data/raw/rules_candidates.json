@@ -1,0 +1,65 @@
+{
+  "_note": "Candidate IIT Patna academic rules, quoted verbatim from public PDFs. The final knowledge base keeps 2-3 of these (data/rules.json) once the persona is decided. Checked on 2026-11-06.",
+  "sources": {
+    "ORD": {
+      "title": "IIT Patna B.Tech Ordinances and Regulations (header: 'Applicable for 2015 Batch onwards')",
+      "url": "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf"
+    },
+    "NPTEL": {
+      "title": "IIT Patna: Guidelines regarding credit transfer for NPTEL online courses",
+      "url": "https://academics.iitp.ac.in/files/NPTEL_Guidelines.pdf"
+    }
+  },
+  "rules": [
+    {
+      "id": "R-COURSE-CAP",
+      "source": "ORD",
+      "clause": "7.3",
+      "pdf_page": 3,
+      "text": "No semester will normally have more than six lecture based courses and four laboratory courses in a semester. However, in special cases, student may be permitted to take seven lecture-based courses subjected to the recommendation of Faculty Advisor and approval of Departmental Academic Programme Committee (DAPC).",
+      "check": {"type": "max_courses_per_semester", "lecture": 6, "lab": 4, "lecture_with_approval": 7}
+    },
+    {
+      "id": "R-YEAR-GATE",
+      "source": "ORD",
+      "clause": "8.4(a)",
+      "pdf_page": 4,
+      "text": "A student must pass all first year courses before registering for the third year courses.",
+      "check": {"type": "year_gate", "must_pass_all_of_year": 1, "before_registering_year": 3}
+    },
+    {
+      "id": "R-OVERLOAD",
+      "source": "ORD",
+      "clause": "8.4(c)",
+      "pdf_page": 4,
+      "text": "Provision for overloading: Students of 5th semester onwards having CPI of at least 8.0 may be allowed to credit an extra course per semester over the prescribed list of courses of the department for the concerned semester.",
+      "check": {"type": "overload", "from_semester": 5, "min_cpi": 8.0, "extra_courses": 1}
+    },
+    {
+      "id": "R-NPTEL",
+      "source": "NPTEL",
+      "clause": "items 7, 9, 11",
+      "pdf_page": 1,
+      "text": "7. Core courses shall not be considered for NPTEL substitution or credit transfer. Only electives can be substituted. ... 9. UG students can acquire maximum 8 credits through NPTEL. ... 11. Student may opt for those NPTEL courses only, the schedule of which do not coincide with existing Time Table of IIT Patna.",
+      "check": {"type": "nptel_limit", "max_credits": 8, "may_replace": ["elective"], "needs_approval": "DAPC"}
+    },
+    {
+      "id": "R-F-GRADE",
+      "source": "ORD",
+      "clause": "8.5(a)",
+      "pdf_page": 4,
+      "text": "Students obtaining grade 'F' in any compulsory subject in any semester may clear it in the subsequent summer term examination/supplementary examination or must repeat it in the next appropriate semester when it is offered.",
+      "check": {"type": "f_grade_repeat", "applies_to": "compulsory"}
+    }
+  ],
+  "not_used": [
+    {
+      "id": "R-CREDIT-BAND",
+      "source": "ORD",
+      "clause": "8.4(b)",
+      "pdf_page": 4,
+      "text": "Normally, the number of credits registered for during a semester should not be less than 30credits and should not exceed 50credits. The L-T-P loading for a semester should not exceed 32 contact hours per week.",
+      "why_not_used": "Uses the old credit system (clause 7.1: two credits per lecture period, 280-300 total). The revised NEP-2020 curriculum uses C = L + T + P/2 (CSE total 167, about 17-23 per semester), so 30-50 cannot be applied to the new credit numbers. Inconsistency between sources; documented in data/sources.md."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "_about": "The 3 real IIT Patna rules the checker enforces in code. Quotes are verbatim; full candidates list in data/raw/rules_candidates.json.",
+  "rules": [
+    {
+      "id": "R-COURSE-CAP",
+      "text": "No semester will normally have more than six lecture based courses and four laboratory courses in a semester. However, in special cases, student may be permitted to take seven lecture-based courses subjected to the recommendation of Faculty Advisor and approval of Departmental Academic Programme Committee (DAPC).",
+      "source": {
+        "doc": "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf",
+        "section": "7.3",
+        "page": 3
+      },
+      "check": {
+        "max_lecture_courses": 6,
+        "max_lab_courses": 4
+      }
+    },
+    {
+      "id": "R-NPTEL",
+      "text": "7. Core courses shall not be considered for NPTEL substitution or credit transfer. Only electives can be substituted. ... 9. UG students can acquire maximum 8 credits through NPTEL. ... 11. Student may opt for those NPTEL courses only, the schedule of which do not coincide with existing Time Table of IIT Patna.",
+      "source": {
+        "doc": "https://academics.iitp.ac.in/files/NPTEL_Guidelines.pdf",
+        "items": [
+          7,
+          9
+        ],
+        "page": 1
+      },
+      "check": {
+        "max_nptel_credits": 8,
+        "only_in_elective_slots": true
+      }
+    },
+    {
+      "id": "R-OVERLOAD",
+      "text": "Provision for overloading: Students of 5th semester onwards having CPI of at least 8.0 may be allowed to credit an extra course per semester over the prescribed list of courses of the department for the concerned semester.",
+      "source": {
+        "doc": "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf",
+        "section": "8.4(c)",
+        "page": 4
+      },
+      "check": {
+        "min_cpi_for_extra": 8.0,
+        "max_extra_courses": 1
+      }
+    }
+  ],
+  "grade_points": {
+    "AA": 10,
+    "AB": 9,
+    "BB": 8,
+    "BC": 7,
+    "CC": 6,
+    "CD": 5,
+    "DD": 4,
+    "F": 0
+  },
+  "grade_points_source": {
+    "doc": "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf",
+    "section": "13.1"
+  }
+}
