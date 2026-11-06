@@ -1,9 +1,4 @@
 """The buddy itself: glues KB, store, beliefs, planner, checker, events and the LLM together.
-
-Why this exists: the CLI and the Streamlit UI both call these few methods, so the logic
-lives in one place. Flow for every event:
-  validate -> apply (pure) -> save event + evidence -> beliefs -> plan -> check -> diff -> explain -> save version
-If the checker finds a violation, the version is NOT saved (a bad plan never reaches the student).
 """
 import re
 

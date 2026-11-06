@@ -1,13 +1,4 @@
-"""SQLite storage: append-only events and evidence, plus one snapshot per plan version.
-
-Why this exists (decisions C1, C2, B6, B8):
-- History must never be overwritten. Events and evidence are only ever INSERTed.
-- Each plan version is a snapshot that points to the event that caused it, so
-  "why did my plan change?" is one lookup (events say why, snapshots say what).
-- The same DB also holds the LLM token log and the LLM response cache, so everything
-  is in one inspectable file. Rejected alternative: one JSON file overwritten each time
-  (it destroys the evidence trail).
-Timestamps live in their own columns, never inside the plan JSON (so fingerprints stay stable).
+"""SQLite storage: append-only events and evidence with one snapshot per plan version.
 """
 import json
 import sqlite3

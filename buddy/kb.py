@@ -1,8 +1,6 @@
-"""Load the knowledge base (courses, programme layout, rules, goals) and check it is consistent.
-
-Why this exists: every other module trusts the KB. If a course points to a skill that doesn't
-exist, or a slot lists an unknown course, we want to fail loudly at load time, not produce a
-silently wrong plan later. Plain dicts + one validate() function (decision B2), no framework.
+"""
+Every other modules use this to validate the courses, program details, rules and goals ( its skills ).
+If others fails to validate with the knowledge base it raises error instead of putting invalid data.
 """
 import json
 from dataclasses import dataclass

@@ -1,9 +1,3 @@
-"""All prompts in one place (decision B9). Each comment says what context the call gets.
-
-There are exactly four LLM call types (B10). The LLM never decides the plan and never writes to
-the database; code validates whatever it returns.
-"""
-
 # parse_message: gets the raw chat message + the allowed ids. Returns intent + an event.
 PARSE_MESSAGE = """You turn a student's chat message into JSON for a study-planning app.
 Reply with ONLY a JSON object of this shape:

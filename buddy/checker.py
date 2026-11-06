@@ -1,13 +1,4 @@
 """Rule checker: is a plan valid under the KB and the real IIT Patna rules?
-
-Why this exists: the mini-PS says rule checks and credit maths live in code, not in the LLM.
-The planner calls this on every plan it makes, and the tests feed it deliberately bad plans.
-Each violation names the rule it breaks, so the student (and the reviewer) can see why.
-
-Plan format (made by planner.py):
-  {"semesters": {"6": [{"slot": "core", "code": "CS3202"}, {"slot": "DE-I", "code": "CS3205"}, ...]}, ...}
-  A slot with "code": None is a free choice the buddy leaves to the student.
-  Slot "EXTRA" is an overload course (rule R-OVERLOAD).
 """
 
 

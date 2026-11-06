@@ -1,5 +1,4 @@
-"""Command-line interface. `python -m buddy demo` runs the whole story in one command.
-
+"""`python -m buddy demo` runs the whole story
 Commands: demo, init, event <file>, chat "<message>", plan, history, diff <v1> <v2>, tokens, reset.
 The Streamlit UI (app.py) calls the same Buddy methods; this file stays plain so it's easy to
 change live.

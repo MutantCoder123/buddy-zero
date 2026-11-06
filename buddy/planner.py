@@ -1,21 +1,7 @@
 """Deterministic planner: beliefs + goal + rules -> a plan for semesters VI-VIII.
 
-Why this exists (decisions A6, A7, C6, C8): the plan is built by code, never by the LLM, so the
-same input always gives the same plan, and every item carries a reason that code wrote.
-
-How it works:
-1. Gap per required skill = max(0, 75 - belief). Core and in-progress courses already teach
-   their skills, so those skills count as "covered".
-2. Greedy fill of the elective slots: always take the (slot, course) pair that closes the most
-   uncovered gap. Ties: keep what the previous plan had (so small events cause small diffs),
-   then earlier semester, then course code.
-3. CGPA guard (A7): at most one "stretch" elective per semester (one that needs a skill the
-   student is currently weak in), so a semester isn't stacked with risky courses.
-4. If a needed skill is still uncovered, use NPTEL, but only in an elective slot and within
-   8 credits (rule R-NPTEL). NPTEL is the fallback, not the first choice.
-5. Practice items for weak implementation skills; hands-on checks for implementation skills we
-   only know from grades; a re-check wherever a grade and a test conflict.
-Nothing here reads the clock, so the plan has no timestamps and its fingerprint is stable (B7).
+the plan is built by code, not by the LLM, so the
+same input always gives the same plan wiht a reason that code wrote.
 """
 import hashlib
 import json
